@@ -1,5 +1,7 @@
 # adnus (AdNuS):  Advanced Number Systems.
 
+# AdNuS <img src="https://github.com/WhiteSymmetry/adnus/blob/main/docs/adnus.png" alt="adnus" align="right" height="140"/>
+
 ---
 [![PyPI version](https://badge.fury.io/py/adnus.svg)](https://badge.fury.io/py/adnus)
 
@@ -19,7 +21,7 @@
 [![Anaconda-Server Badge](https://anaconda.org/bilgi/adnus/badges/license.svg)](https://anaconda.org/bilgi/adnus)
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-Open%20Source-brightgreen.svg)](https://opensource.org/)
-[![Documentation Status](https://app.readthedocs.org/projects/adnus/badge/?0.1.0=main)](https://adnus.readthedocs.io/en/latest)
+[![Documentation Status](https://app.readthedocs.org/projects/adnus/badge/?0.2.4=main)](https://adnus.readthedocs.io/en/latest)
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/-/badge)](https://www.bestpractices.dev/projects/-)
 
@@ -31,6 +33,7 @@
 [![PyPI Downloads](https://static.pepy.tech/badge/adnus)](https://pepy.tech/projects/adnus)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![Linted with Ruff](https://img.shields.io/badge/Linted%20with-Ruff-green?logo=python&logoColor=white)](https://github.com/astral-sh/ruff)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/WhiteSymmetry/adnus)
 
 ---
 
@@ -267,3 +270,56 @@ This project is licensed under the AGPL License.
 
 Contributions are welcome! Please feel free to submit a pull request or open an issue for any bugs or feature requests.
 
+# Pixi:
+
+[![Pixi](https://img.shields.io/badge/Pixi-Pixi-brightgreen.svg)](https://prefix.dev/channels/bilgi)
+
+pixi init adnus
+
+cd adnus
+
+pixi workspace channel add https://repo.prefix.dev/bilgi --prepend
+
+✔ Added https://repo.prefix.dev/bilgi
+
+pixi add adnus
+
+✔ Added adnus >=0.2.4,<2
+
+pixi install
+
+pixi shell
+
+pixi run python -c "import adnus; print(adnus.__version__)"
+
+### Çıktı: 0.2.4
+
+pixi remove adnus
+
+conda install -c https://prefix.dev/bilgi adnus
+
+pixi run python -c "import adnus; print(adnus.__version__)"
+
+### Çıktı: 0.2.4
+
+pixi run pip list | grep adnus
+
+### adnus  0.2.4
+
+pixi run pip show adnus
+
+Name: adnus
+
+Version: 0.2.4
+
+Summary: A Python library for Advanced Number Systems (AdNuS), including Bicomplex, Neutrosophic, Hyperreal numbers, reals, Complex, Quaternion, Octonion, Sedenion, Pathion, Chingon, Routon, Voudon.
+
+Home-page: https://github.com/WhiteSymmetry/adnus
+
+Author: Mehmet Keçeci
+
+Author-email: Mehmet Keçeci <...>
+
+License: GNU AFFERO GENERAL PUBLIC LICENSE
+
+Copyright (c) 2025-2026 Mehmet Keçeci
